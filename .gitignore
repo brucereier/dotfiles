@@ -1,7 +1,9 @@
 tags
 test.sh
 .luarc.json
+.gitignore
 nvim
 
 spell/
+.github/
 lazy-lock.json
